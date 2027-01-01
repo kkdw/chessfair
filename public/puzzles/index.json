@@ -1,0 +1,12 @@
+{
+  "sets": [
+    {
+      "id": "starter-fairground",
+      "name": "Starter Fairground Mix",
+      "description": "32 hand-verified positions across quiet, small, medium, large, and jackpot tiers.",
+      "file": "starter-fairground.json",
+      "count": 32,
+      "license": "CC0-1.0"
+    }
+  ]
+}
